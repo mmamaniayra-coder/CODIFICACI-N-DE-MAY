@@ -1,13 +1,13 @@
 # CODIFICACI-N-DE-MAY
+
 “PROYECTO DE CODIFICACIÓN PARA PRÁCTICA ACADÉMICA”.
+
 import tkinter
 from tkinter import messagebox
-# FUNCIONALID
+
 def saludar():
     nombre = caja.get()
     messagebox.showinfo("Saludo", "Hola " + nombre + ",bienvenido")
-# showinfo: muestra una ventana con mensaje informatico
-
 
 
 # INTERFAZ GRAFICA
